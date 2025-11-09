@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>planMfs</title>
+    <link rel="stylesheet" href="src/output.css">
+
+
+    
+</head>
+<body>
+    <!-- mobile device -->
+    <div class="max-w-[1320px] m-auto text-center">
+           <div class="mockup-phone">
+  <div class="mockup-phone-camera"></div>
+  <div class="mockup-phone-display text-white grid place-content-center bg-neutral-900">
+    <!-- Toast start --> 
+   <div class="toast toast-center" hidden id="errorMsg">
+  <div class="alert bg-red-600">
+    <span>Wrong Number</span>
+  </div>
+  <!-- <div class="alert bg-green-300">
+    <span>Message sent successfully.</span>
+  </div> -->
+</div>
+   <!-- Toast end -->
+    <!-- Mobile Content -->
+     <fieldset class="fieldset bg-amber-400 border-base-300 rounded-box w-xs border p-4">
+  <legend class="fieldset-legend pt-8 font-sans">Login</legend>
+
+  <label class="label text-black font-sans" for="number">Number</label>
+  <input type="text" class="input" placeholder="Number" id="number" />
+
+  <label class="label text-black font-sans" for="pinNumber" >Pin Number</label>
+  <input type="password" class="input" placeholder="4 Digit pin" id="pinNumber" />
+
+  <button class="btn btn-neutral mt-4" id="loginBtn">Login</button>
+</fieldset>
+      <!-- Mobile Content -->
+</div>
+    </div>
+     <!-- mobile device -->
+    </div>
+      
+ 
+
+   <script src="js/script.js"></script>
+</body>
+</html>
